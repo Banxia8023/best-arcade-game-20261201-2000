@@ -1,5 +1,7 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
+// A working best-game-01 entry (Node 22, standard library only) for the make.fun competition
+// best-arcade-game-20261201-2000 ("Make the best arcade game", entries open 2026-12-01T20:00:00Z
+// to 2026-12-02T20:00:00Z, $100 shared by the top 50): the game is this directory's game/
+// folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
 // judge reads, with the vendored make.fun library. The game is Glimmer Reef: a diver swims a
